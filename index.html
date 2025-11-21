@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Secure Password Generator</h2>
+
+        <!-- Username -->
+        <div class="input-group">
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Enter username">
+        </div>
+
+        <!-- Password with eye icon -->
+        <div class="input-group password-group">
+            <label>Password</label>
+            <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Your password will appear here">
+                <span id="togglePassword" class="eye-icon">👁️</span>
+            </div>
+        </div>
+
+        <!-- Options -->
+        <div class="options">
+            <label>Password Length</label>
+            <input type="number" id="length" min="4" max="30" value="12">
+
+            <div class="checkboxes">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="uppercase" checked>
+                    <label for="uppercase">Include Uppercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="lowercase" checked>
+                    <label for="lowercase">Include Lowercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="numbers" checked>
+                    <label for="numbers">Include Numbers</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="symbols" checked>
+                    <label for="symbols">Include Symbols</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button id="generate">Generate</button>
+            <button id="copy">Copy</button>
+        </div>
+
+        <!-- Login Button -->
+        <button id="login">Login</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
